@@ -5,7 +5,7 @@ Landing page project from The Odin Project's Foundations course, built with HTML
 ## Links
 
 - Assignment: https://www.theodinproject.com/lessons/foundations-landing-page
-- Live page: _GitHub Pages link (to add after deploy)_
+- Live page: https://wadem82.github.io/odin-landing-page/
 
 ## Credits
 
