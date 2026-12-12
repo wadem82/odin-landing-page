@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  padding: 0;
+  border-left: 10px solid black;
+  border-right: 10px solid black;
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+.header {
+  font-size: 24px;
+  font-weight: 900;
+  color: #f9faf8;
+  background-color: #1f2937;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0px 64px;
+}
+
+ol {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 16px;
+}
+
+a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: normal;
+  color: #f9faf8;
+}
+
+.hero-section {
+  background-color: #1f2937;
+  color: #f9faf8;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.hero-header {
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.hero-group {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  max-width: 400px;
+}
+
+.hero-text {
+  font-size: 18px;
+  color: #e5e7eb;
+  padding-bottom: 8px;
+}
+
+button {
+  background-color: #3882f6;
+  border-radius: 8px;
+  padding: 8px 24px;
+}
+
+.hero-img {
+  border: 5px solid #e5e7eb;
+  height: 200px;
+  width: 500px;
+  text-align: center;
+  align-content: center;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 64px;
+}
+
+.info-header {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+  text-align: center;
+}
+
+.img-txt,
+.img-txt-2 {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+}
+
+.info-img,
+.info-img-txt {
+  border: 3px solid black;
+  border-radius: 8px;
+  height: 150px;
+  width: 150px;
+  text-align: center;
+  align-content: center;
+}
+
+.quote {
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+  color: #1f2937;
+  background-color: #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  padding: 48px;
+}
+
+.signature {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.footer {
+  background-color: #3882f6;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 32px 128px;
+  padding: 24px 128px;
+  border-radius: 8px;
+}
+
+.footer-header {
+  font-size: 36px;
+  font-weight: 900;
+}
+
+.footer-txt {
+}
+
+.sub-footer {
+  background-color: #1f2937;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 40px 0px;
+}
