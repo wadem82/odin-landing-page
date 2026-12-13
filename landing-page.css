@@ -1,16 +1,16 @@
 body {
   margin: 0;
-  padding: 0;
   border-left: 10px solid black;
   border-right: 10px solid black;
   font-family: "Roboto", Arial, sans-serif;
+  background-color: rgb(63, 63, 63);
 }
 
 .header {
   font-size: 24px;
   font-weight: 900;
-  color: #f9faf8;
-  background-color: #1f2937;
+  color: crimson;
+  background-color: black;
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -21,7 +21,7 @@ ol {
   display: flex;
   align-items: center;
   list-style: none;
-  gap: 24px;
+  gap: 8px;
   margin: 0px;
   padding: 0px;
 }
@@ -30,12 +30,24 @@ a {
   text-decoration: none;
   font-size: 16px;
   font-weight: normal;
-  color: #f9faf8;
+  color: crimson;
+  border-radius: 8px;
+  border: 2px solid purple;
+  padding: 4px 8px;
+  box-shadow: 2px 2px 2px purple;
+}
+
+a:hover {
+  box-shadow: 0px 0px 0px purple;
+}
+
+a:active {
+  box-shadow: inset 1px 1px 1px purple;
 }
 
 .hero-section {
-  background-color: #1f2937;
-  color: #f9faf8;
+  background-color: black;
+  color: purple;
   display: flex;
   justify-content: space-around;
   align-items: center;
@@ -50,18 +62,21 @@ a {
 .hero-group {
   display: flex;
   flex-direction: column;
-  flex-wrap: wrap;
   max-width: 450px;
 }
 
 .hero-text {
   font-size: 18px;
-  color: #e5e7eb;
+  color: crimson;
   padding-bottom: 8px;
 }
 
+.hero-img img {
+  border: 1px solid purple;
+}
+
 button {
-  background-color: #3882f6;
+  background-color: rgb(201, 111, 1);
   border: 2px solid white;
   color: white;
   font-weight: 900;
@@ -80,7 +95,7 @@ button {
 
 .info-header {
   font-size: 36px;
-  color: #1f2937;
+  color: darkorange;
   font-weight: 900;
   text-align: center;
   margin-bottom: 48px;
@@ -95,9 +110,11 @@ button {
 
 .info-img img {
   border-radius: 8px;
+  border: 2px solid purple;
 }
 
 .info-img-txt {
+  color: darkorange;
   width: 160px;
   text-align: center;
   align-content: center;
@@ -107,8 +124,8 @@ button {
   font-size: 36px;
   font-weight: 300;
   font-style: italic;
-  color: #1f2937;
-  background-color: #e5e7eb;
+  color: purple;
+  background-color: grey;
   display: flex;
   flex-direction: column;
   padding: 128px 224px;
@@ -121,8 +138,8 @@ button {
 }
 
 .footer {
-  background-color: #3882f6;
-  color: #e5e7eb;
+  background-color: black;
+  color: crimson;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -138,8 +155,8 @@ button {
 
 .sub-footer {
   font-size: 18px;
-  background-color: #1f2937;
-  color: #e5e7eb;
+  background-color: black;
+  color: darkorange;
   text-align: center;
   padding: 40px 0px;
 }

@@ -9,4 +9,4 @@ Landing page project from The Odin Project's Foundations course, built with HTML
 
 ## Credits
 
-_Image credits (to add if any images are used)_
+Used old photos of the kids carved pumpkins.
